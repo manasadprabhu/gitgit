@@ -18,8 +18,8 @@ pipeline{
     }
     stage('3.Build and tag docker image'){
       steps{
-        echo "Building image tagged with build #${env.BUILD_NUMBER} and latest..."
-        bat "docker build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} -t ${REGISTRY}/${IMAGE_NAME}:latest  ."
+        echo "Building image tagged with build ..."
+        bat "docker build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} -t ${REGISTRY}/${IMAGE_NAME}:latest ."
       }
     }
     stage('4.push image to repository'){
