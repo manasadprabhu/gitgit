@@ -24,7 +24,7 @@ pipeline{
     }
     stage('4.push image to repository'){
       steps{
-        echo"pushing versioned image "
+        echo "pushing versioned image "
         bat "docker push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
         bat "docker push ${REGISTRY}/${IMAGE_NAME}:latest"
       }
