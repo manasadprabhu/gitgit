@@ -13,7 +13,7 @@ pipeline{
     stage('2.Application Build and test'){
       steps{
         echo "verifying python syntax.."
-        bat '"C:\Users\sujan\AppData\Local\Programs\Python\Python313\python.exe" -m py_compile app.py'
+        bat '"C:\\Users\\sujan\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m py_compile app.py'
       }
     }
     stage('3.Build and tag docker image'){
