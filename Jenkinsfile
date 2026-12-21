@@ -32,7 +32,7 @@ pipeline{
   }
   post{
     success{
-      echo "pipeline successful IMage 
+      echo "pipeline successful Image 
       ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} is available locally and in the registry"
     }
   }
